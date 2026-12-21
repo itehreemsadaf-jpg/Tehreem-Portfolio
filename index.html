@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzy - Test Your Knowledge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1>Quizzy.</h1>
+        <p>Learn • Play • Grow</p>
+    </nav>
+
+    <section class="hero">
+        <h2>Welcome to Quizzy!</h2>
+        <p>Choose your favourite subject and test your knowledge.</p>
+        <div class="student-login">
+
+    <input type="text" id="student-name" placeholder="Enter your name">
+    <select id="difficulty">
+    <option value="20">Easy</option>
+    <option value="15" selected>Medium</option>
+    <option value="10">Hard</option>
+</select>
+
+    <button id="start-btn">Start Learning</button>
+
+    <h3 id="welcome-message"></h3>
+
+</div>
+    </section>
+
+    <section class="subjects">
+
+        <h2>Choose Your Subject</h2>
+
+        <div class="subject-container">
+
+            <div class="subject-card">
+                <h3>☪ Islamic Knowledge</h3>
+                <p>Learn about Islam and Islamic history.</p>
+                <button onclick="startQuiz('islamic')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <h3>➗ Mathematics</h3>
+                <p>Test your mathematical skills.</p>
+                <button onclick="startQuiz('math')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <h3>🔬 Science</h3>
+                <p>Explore Biology, Physics and Chemistry.</p>
+                <button onclick="startQuiz('science')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <h3>💻 Computer Science</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+                <button onclick="startQuiz('computer')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <h3>🌍 General Knowledge</h3>
+                <p>Explore the world around you.</p>
+                <button onclick="startQuiz('general')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <h3>📚 English</h3>
+                <p>Improve your grammar and vocabulary.</p>
+                <button onclick="startQuiz('english')">Start Quiz</button>
+            </div>
+
+        </div>
+
+    </section>
+<div class="quiz-box">
+
+    <div class="quiz-info">
+        <div class="progress-container">
+    <div id="progress-bar"></div>
+</div>
+        <span id="question-number">Question 1/2</span>
+        <span id="timer">Time: 15s</span>
+    </div>
+
+    <h2 id="question">Your question will appear here</h2>
+
+    <div id="answer-buttons"></div>
+
+    <button id="next-btn">Next Question</button>
+
+    <h3 id="score"></h3>
+    <div id="result-box">
+
+    <h2>🎉 Congratulations!</h2>
+
+    <p id="total-questions"></p>
+
+    <p id="correct-answers"></p>
+
+    <p id="wrong-answers"></p>
+
+    <h3 id="percentage"></h3>
+
+    <button id="try-again-btn">Try Again</button>
+
+</div>
+<button id="back-btn">Back to Subjects</button>
+</div>
+
+    <footer>
+        <p>© 2026 Quizzy. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
