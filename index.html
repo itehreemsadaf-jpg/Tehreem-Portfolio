@@ -4,121 +4,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quizzy - Test Your Knowledge</title>
+    <title>Tehreem Sadaf | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <nav class="navbar">
-        <h1>Quizzy.</h1>
-        <p>Learn • Play • Grow</p>
-    </nav>
+<div class="portfolio-layout">
 
-    <section class="hero">
-        <h2>Welcome to Quizzy!</h2>
-        <p>Choose your favourite subject and test your knowledge.</p>
-        <div class="student-login">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
 
-    <input type="text" id="student-name" placeholder="Enter your name">
-    <select id="difficulty">
-    <option value="20">Easy</option>
-    <option value="15" selected>Medium</option>
-    <option value="10">Hard</option>
-</select>
+        <img src="profile.jpeg" alt="Tehreem Sadaf" class="profile-pic">
 
-    <button id="start-btn">Start Learning</button>
+        <h2>Tehreem Sadaf</h2>
+        <p class="username">@tehreem-sadaf</p>
 
-    <h3 id="welcome-message"></h3>
+        <p class="sidebar-bio">
+            Software Engineering Graduate
+            <br>
+            Aspiring Frontend Developer
+        </p>
 
-</div>
-    </section>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=itehreemsadaf@gmail.com" target="_blank" class="contact-btn">
+    Contact Me
+</a>
 
-    <section class="subjects">
-
-        <h2>Choose Your Subject</h2>
-
-        <div class="subject-container">
-
-            <div class="subject-card">
-                <h3>☪ Islamic Knowledge</h3>
-                <p>Learn about Islam and Islamic history.</p>
-                <button onclick="startQuiz('islamic')">Start Quiz</button>
-            </div>
-
-            <div class="subject-card">
-                <h3>➗ Mathematics</h3>
-                <p>Test your mathematical skills.</p>
-                <button onclick="startQuiz('math')">Start Quiz</button>
-            </div>
-
-            <div class="subject-card">
-                <h3>🔬 Science</h3>
-                <p>Explore Biology, Physics and Chemistry.</p>
-                <button onclick="startQuiz('science')">Start Quiz</button>
-            </div>
-
-            <div class="subject-card">
-                <h3>💻 Computer Science</h3>
-                <p>Learn HTML, CSS and JavaScript.</p>
-                <button onclick="startQuiz('computer')">Start Quiz</button>
-            </div>
-
-            <div class="subject-card">
-                <h3>🌍 General Knowledge</h3>
-                <p>Explore the world around you.</p>
-                <button onclick="startQuiz('general')">Start Quiz</button>
-            </div>
-
-            <div class="subject-card">
-                <h3>📚 English</h3>
-                <p>Improve your grammar and vocabulary.</p>
-                <button onclick="startQuiz('english')">Start Quiz</button>
-            </div>
-
+        <div class="sidebar-details">
+            <p><span>Location</span> Pakistan</p>
+            <p><span>Education</span> Software Engineering</p>
+            <p><span>University</span> Virtual University</p>
         </div>
 
-    </section>
-<div class="quiz-box">
+        
+        <div class="sidebar-contact">
+    <p>Email</p>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=itehreemsadaf@gmail.com"
+   target="_blank">
+    itehreemsadaf@gmail.com
+</a>
 
-    <div class="quiz-info">
-        <div class="progress-container">
-    <div id="progress-bar"></div>
-</div>
-        <span id="question-number">Question 1/2</span>
-        <span id="timer">Time: 15s</span>
-    </div>
-
-    <h2 id="question">Your question will appear here</h2>
-
-    <div id="answer-buttons"></div>
-
-    <button id="next-btn">Next Question</button>
-
-    <h3 id="score"></h3>
-    <div id="result-box">
-
-    <h2>🎉 Congratulations!</h2>
-
-    <p id="total-questions"></p>
-
-    <p id="correct-answers"></p>
-
-    <p id="wrong-answers"></p>
-
-    <h3 id="percentage"></h3>
-
-    <button id="try-again-btn">Try Again</button>
+    <p>LinkedIn</p>
+    <a href="https://www.linkedin.com/in/tehreem-sadaf-b85397334/"
+       target="_blank">
+        View LinkedIn Profile
+    </a>
+<p>GitHub</p>
+<a href="https://github.com/itehreemsadaf-jpg"
+   target="_blank">
+    View GitHub Profile
+</a>
 
 </div>
-<button id="back-btn">Back to Subjects</button>
+
+    </aside>
+
+
+    <!-- RIGHT MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- INTRODUCTION -->
+        <section class="intro-section" id="home">
+
+            <p class="section-label">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Tehreem Sadaf</span></h1>
+
+            <h2>Frontend Web Developer</h2>
+
+            <p>
+                I'm a Software Engineering graduate passionate about
+                building clean, modern and user-friendly websites.
+                I work with HTML, CSS and JavaScript and continuously
+                improve my development skills.
+            </p>
+
+            <div class="quick-links">
+                <a href="#projects">MY PROJECTS</a>
+                <a href="mailto:itehreemsadaf@gmail.com">EMAIL ME</a>
+            </div>
+
+            <div class="info-badges">
+                
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="content-section" id="about">
+
+            <h2>About Me</h2>
+
+            <div class="code-box">
+                <p><span class="code-purple">const</span> tehreem = {</p>
+                <p class="indent"><span class="code-blue">name:</span> "Tehreem Sadaf",</p>
+                <p class="indent"><span class="code-blue">degree:</span> "BS Software Engineering",</p>
+                <p class="indent"><span class="code-blue">university:</span> "Virtual University of Pakistan",</p>
+                <p class="indent"><span class="code-blue">field:</span> "Frontend Web Development",</p>
+                <p class="indent"><span class="code-blue">interests:</span> ["Web Design", "Development", "Technology"],</p>
+                <p class="indent"><span class="code-blue">currentlyLearning:</span> "JavaScript"</p>
+                <p>};</p>
+            </div>
+
+            <p class="section-description">
+                I enjoy learning new technologies and turning ideas
+                into useful, user-friendly web experiences.
+            </p>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="content-section" id="skills">
+
+            <h2>Technical Skills</h2>
+
+            <div class="skills-list">
+                <div class="skill-item">
+                    <h3>HTML</h3>
+                    <p>Webpage Structure</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>CSS</h3>
+                    <p>Styling & Layout</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>JavaScript</h3>
+                    <p>Interactive Websites</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-Friendly Layouts</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section class="content-section" id="education">
+
+            <h2>Education</h2>
+
+            <div class="education-card">
+                <span class="card-label">DEGREE</span>
+                <h3>BS Software Engineering</h3>
+                <p>Virtual University of Pakistan</p>
+                <p>Graduate</p>
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="content-section" id="projects">
+
+            <h2>Featured Projects</h2>
+
+            <div class="projects-list">
+
+                <div class="project-card">
+                    <div class="project-preview amazon-preview">
+    <img src="./amazon clone/amazon-preview.png" alt="Amazon Clone Preview">
 </div>
 
-    <footer>
-        <p>© 2026 Quizzy. All Rights Reserved.</p>
-    </footer>
+                    <div class="project-details">
+                        <h3>Amazon Clone</h3>
+                        <p>
+                            An e-commerce website interface created
+                            using HTML and CSS.
+                        </p>
+                        <span class="tech-stack">HTML · CSS</span>
+                        <a href="./amazon clone/project.html" target="_blank">
+                            View Project →
+                        </a>
+                    </div>
+                </div>
 
-    <script src="script.js"></script>
 
+                <div class="project-card">
+
+                    <img src="./Quizzy/quizzy-preview.png"
+                         alt="Quizzy Website Preview"
+                         class="project-preview">
+
+                    <div class="project-details">
+                        <h3>Quizzy - Online Quiz Website</h3>
+                        <p>
+                            An interactive quiz website featuring
+                            multiple subjects, questions, timer
+                            and score tracking.
+                        </p>
+                        <span class="tech-stack">HTML · CSS · JavaScript</span>
+                        <a href="./Quizzy/index.html" target="_blank">
+                            View Project →
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="content-section contact-section" id="contact">
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Interested in connecting or discussing a project?
+                Feel free to reach out.
+            </p>
+
+            <a href="mailto:itehreemsadaf@gmail.com" class="contact-link">
+                itehreemsadaf@gmail.com
+            </a>
+
+        </section>
+
+
+        <footer>
+            © 2026 Tehreem Sadaf. All Rights Reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
